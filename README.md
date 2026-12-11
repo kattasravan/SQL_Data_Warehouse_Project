@@ -42,7 +42,7 @@ SQL_Data_Warehouse_Project/
 │   ├── silver/             # DDL and stored procedures for data cleansing & standardization
 │   └── gold/               # DDL views for star schema dimensions and fact tables
 └── tests/                  # Data quality and validation scripts for Silver and Gold layers
-
+```
 ---
 
 ## 🚀 Project Requirements
