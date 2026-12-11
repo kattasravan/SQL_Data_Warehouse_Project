@@ -42,3 +42,36 @@ SQL_Data_Warehouse_Project/
 │   ├── silver/             # DDL and stored procedures for data cleansing & standardization
 │   └── gold/               # DDL views for star schema dimensions and fact tables
 └── tests/                  # Data quality and validation scripts for Silver and Gold layers
+
+---
+
+## 🚀 Project Requirements
+
+### Building the Data Warehouse (Data Engineering)
+* **Objective:** Develop a modern data warehouse using SQL Server to consolidate sales data, enabling analytical reporting and informed decision-making.
+* **Data Sources:** Import data from two source systems (ERP and CRM) provided as CSV files.
+* **Data Quality:** Cleanse and resolve data quality issues prior to analysis.
+* **Integration:** Combine both sources into a single, user-friendly data model designed for analytical queries.
+* **Scope:** Focus on the latest dataset only; historization of data is not required.
+* **Documentation:** Provide clear documentation of the data model and data catalog to support both business stakeholders and analytics teams.
+
+### BI: Analytics & Reporting (Data Analysis)
+* **Objective:** Develop SQL-based analytics to deliver detailed insights into:
+  * **Customer Behavior**
+  * **Product Performance**
+  * **Sales Trends**
+
+---
+
+## 🛠️ Tools & Technologies
+
+* **Database Engine:** SQL Server & SQL Server Management Studio (SSMS)
+* **Language:** T-SQL
+* **Architecture & Modeling:** Draw.io (Architecture, Data Flow, Integration & Star Schema diagrams)
+* **Version Control:** Git & GitHub
+
+---
+
+## 🛡️ License
+
+This project is licensed under the [MIT License](LICENSE). Inspired by the [Data With Baraa SQL Data Warehouse Project](https://github.com/DataWithBaraa/sql-data-warehouse-project).
