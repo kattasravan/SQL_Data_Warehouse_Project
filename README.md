@@ -14,7 +14,6 @@ The data architecture for this project follows the **Medallion Architecture** wi
 2. **Silver Layer:** Performs data cleansing, standardization, and normalization processes to prepare the data for analytical modeling.
 3. **Gold Layer:** Houses business-ready data modeled into a star schema (facts and dimensions) required for reporting and analytics.
 
-*(Tip: Once you upload your `data_architecture.png` diagram to your repo, you can embed it here using `![Data Architecture](docs/data_architecture.png)`.)*
 
 ---
 
